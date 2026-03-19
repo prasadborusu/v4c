@@ -54,3 +54,11 @@ To enable image uploads, also run `supabase/fix_storage_bucket.sql`.
 | Citizen | `/dashboard` | Submit & track complaints, give feedback |
 | Officer | `/officer` | View assigned complaints, update status |
 | Admin | `/admin` | View all complaints, assign officers, analytics |
+
+## video demo
+
+
+
+https://github.com/user-attachments/assets/b392fe33-f933-4bb3-9e2e-a486d4328079
+
+
